@@ -1,0 +1,8 @@
+1321 domains in list, 0 already done, 1321 to scan
+200
+400
+600
+800
+1000
+1200
+done: 1321 rows, 320 unreachable (run scan again to retry them)

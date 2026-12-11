@@ -1,0 +1,134 @@
+{
+  "domains": 1321,
+  "scan_first": "2026-12-11T22:35:09Z",
+  "scan_last": "2026-12-11T23:27:39Z",
+  "min_group": 20,
+  "q1": {
+    "classes_wellknown": {
+      "unreachable": 392,
+      "valid": 28,
+      "absent": 631,
+      "not_a_file": 266,
+      "incomplete": 4
+    },
+    "legacy_only_files": 12,
+    "www_tried_after_apex_unreachable": 391,
+    "files_found_on_www_only": 2,
+    "absent_codes": {
+      "404": 442,
+      "403": 165,
+      "503": 5,
+      "406": 4,
+      "202": 3,
+      "502": 2,
+      "401": 2,
+      "525": 2
+    },
+    "valid_any_path": 41,
+    "valid_pct": 3.1,
+    "any_file_any_path": 46,
+    "any_file_pct": 3.5,
+    "wellknown_files": 32
+  },
+  "q2": {
+    "files": 46,
+    "with_expiry": 42,
+    "expired": 11,
+    "expired_pct_of_files": 23.9,
+    "expires_over_a_year": 11,
+    "incomplete": 5,
+    "wrong_type": 0,
+    "repeated_expires": 0,
+    "no_contact": 1,
+    "no_expires": 4
+  },
+  "q3": {
+    "Federal - Executive": {
+      "domains": 1172,
+      "valid": 40,
+      "any_file": 44,
+      "unreachable": 275,
+      "valid_pct": 3.4,
+      "any_file_pct": 3.8
+    },
+    "Federal - Legislative": {
+      "domains": 122,
+      "valid": 1,
+      "any_file": 2,
+      "unreachable": 34,
+      "valid_pct": 0.8,
+      "any_file_pct": 1.6
+    },
+    "Federal - Judicial": {
+      "domains": 25,
+      "valid": 0,
+      "any_file": 0,
+      "unreachable": 10,
+      "valid_pct": 0.0,
+      "any_file_pct": 0.0
+    }
+  },
+  "q4": {
+    "http_200": 298,
+    "not_a_file": 266,
+    "not_a_file_pct_of_200": 89.3
+  },
+  "q5": {
+    "valid": 41,
+    "optional_fields": {
+      "policy": 33,
+      "encryption": 4,
+      "acknowledgments": 4,
+      "canonical": 14,
+      "hiring": 19,
+      "preferred-languages": 21
+    },
+    "signed": 0,
+    "contact_kinds": {
+      "email": 34,
+      "web": 19,
+      "phone": 1
+    }
+  },
+  "q6": {
+    "contact_scope_of_valid": {
+      "other_gov": 22,
+      "same_domain": 14,
+      "outside_gov": 5
+    },
+    "note": "a file with several contacts is counted once, under the first of same_domain, other_gov, outside_gov, unreadable"
+  },
+  "q7": {
+    "domains_with_registry_contact": 1189,
+    "registry_contact_but_no_valid_file": 1150,
+    "pct_of_those": 96.7
+  },
+  "extra": {
+    "answered_over_https": 1001,
+    "valid_pct_of_answered": 4.1,
+    "any_file_pct_of_answered": 4.6,
+    "registry_contact_and_answered": 934,
+    "registry_contact_answered_no_valid_file": 895,
+    "registry_contact_answered_no_valid_pct": 95.8,
+    "largest_group_sharing_one_expiry_date": 8,
+    "files_expiring_more_than_ten_years_out": 1,
+    "valid_and_unexpired": 30,
+    "valid_and_unexpired_pct_of_all": 2.3,
+    "valid_and_unexpired_pct_of_answered": 3.0,
+    "text_plain_200_not_a_file": 7,
+    "html_200_not_a_file": 259
+  },
+  "q8": {
+    "redirected_to_other_host": 613,
+    "redirected_any": 619,
+    "unreachable_at_apex": 392,
+    "unreachable_after_www": 320,
+    "unreachable_kinds": {
+      "dns": 253,
+      "tls": 54,
+      "timeout": 74,
+      "reset": 9,
+      "refused": 2
+    }
+  }
+}
